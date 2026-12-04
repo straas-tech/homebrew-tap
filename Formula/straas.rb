@@ -6,30 +6,30 @@
 class Straas < Formula
   desc "Squad-driven workspace CLI for Claude-based development environments"
   homepage "https://github.com/straas-tech/homebrew-tap"
-  version "0.17.0"
+  version "0.18.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/straas-tech/install/releases/download/v0.17.0/straas_darwin_arm64.tar.gz"
-      sha256 "5b002a606d96cfd2851f13c210dd49b8b1c929696972054a0dc37a47b5549d39"
+      url "https://github.com/straas-tech/install/releases/download/v0.18.0/straas_darwin_arm64.tar.gz"
+      sha256 "b52a1286038e1c1df7879dda64f0d3f06e9f462d38dc62ec39cde86c310a0c30"
     end
 
     on_intel do
-      url "https://github.com/straas-tech/install/releases/download/v0.17.0/straas_darwin_amd64.tar.gz"
-      sha256 "0574ff39c9a8ccbb2cdda95c0ee7cd6efb60de0fe53680c08bec9f3643cd6e2a"
+      url "https://github.com/straas-tech/install/releases/download/v0.18.0/straas_darwin_amd64.tar.gz"
+      sha256 "20c74e94f7ae954d59185694550d2a1ee1315d1d5f4086023269742522e1bbb0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/straas-tech/install/releases/download/v0.17.0/straas_linux_arm64.tar.gz"
-      sha256 "88b6b91a6682c2af2b8e7a6d7e6d27a8aefad381ac89240cdf15ddb47e39b152"
+      url "https://github.com/straas-tech/install/releases/download/v0.18.0/straas_linux_arm64.tar.gz"
+      sha256 "5f09c05aee797d18a77ce0293542f0dceb94e78cc0ade11c2c307fdff8e5ee7d"
     end
 
     on_intel do
-      url "https://github.com/straas-tech/install/releases/download/v0.17.0/straas_linux_amd64.tar.gz"
-      sha256 "e1bdb189b530e2dfe76cebd796aacc512566024022056e92e01ae4bc93057034"
+      url "https://github.com/straas-tech/install/releases/download/v0.18.0/straas_linux_amd64.tar.gz"
+      sha256 "798c7938f2239be352d2d3fea5e7bf9696985d78247825376eabd9bf789c7199"
     end
   end
 
